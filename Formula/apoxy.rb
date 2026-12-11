@@ -3,25 +3,25 @@
 class Apoxy < Formula
   desc "Apoxy CLI - cloud-native API proxy"
   homepage "https://apoxy.dev"
-  version "0.24.0"
+  version "0.24.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.0/apoxy_Darwin_arm64.tar.gz"
-      sha256 "e68d71d09a72f2e00633fd852555395555a50a9c13a3ef4e12cb86572fa91afd"
+      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.1/apoxy_Darwin_arm64.tar.gz"
+      sha256 "9eefb31d44f13070b321a1fc02b7289d0e1a32e5f3b8ed81e933b705504b2f05"
     else
-      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.0/apoxy_Darwin_x86_64.tar.gz"
-      sha256 "821bead22a3417d4bc64e7b47ecba669b0c44f2d3cec8d87d4ba471a3e3e42e0"
+      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.1/apoxy_Darwin_x86_64.tar.gz"
+      sha256 "0b950c7778c50d03ee82b5e87f054dde414ada36728be6ab4fc84701f8b01763"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.0/apoxy_Linux_arm64.tar.gz"
-      sha256 "803e9553d42a6e9de5782bd483f4d8b55e221866f53191688c5e12a3cddc8e4e"
+      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.1/apoxy_Linux_arm64.tar.gz"
+      sha256 "6d978856618ed2e7a2f774dac28c9186da4b6754e77ed2ec163f2327f7e375ff"
     else
-      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.0/apoxy_Linux_x86_64.tar.gz"
-      sha256 "1fcef49cc9b7445b65d457cd2e00f31d5612a2149504b7e65ad17481f519f999"
+      url "https://github.com/apoxy-dev/apoxy/releases/download/v0.24.1/apoxy_Linux_x86_64.tar.gz"
+      sha256 "a6fb67352c201111984b432354388e5f884dea9981108fe14b37b3318398ac58"
     end
   end
 
@@ -33,4 +33,3 @@ class Apoxy < Formula
     system "#{bin}/apoxy", "version"
   end
 end
-
